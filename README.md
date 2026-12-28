@@ -66,7 +66,7 @@
 
 MyOSINT provides a public‑source OSINT toolkit operated by Aryan Walia. It offers username sweeps, deep search, email breach checks, WHOIS/RDAP domain data, DNS/DMARC lookups, IP geolocation, and in‑browser EXIF and email‑header analysis. The service emphasizes reliable, documented sources and validation to reduce false‑positives, publishing breach files, case studies, and practical guides with clear attribution and source links.
 
-**Areas:** Company · OSINT · Security · Data-Privacy · Open-Source
+**Areas:** Company · OSINT · Security · Privacy · Open Source
 
 ## MyOSINT on APIs.io
 
@@ -74,12 +74,12 @@ Everything profiled for MyOSINT is published on APIs.io rather than in this repo
 
 ### APIs (6)
 
-- [MyOSINT Breaches API](https://apis.io/apis/myosintapp-com/myosintapp-com-breaches-api/) — The Breaches API from MyOSINT, for breaches.
-- [MyOSINT Breaches.json API](https://apis.io/apis/myosintapp-com/myosintapp-com-breaches-json-api/) — The Breaches.json API from MyOSINT, for breaches.json.
 - [MyOSINT Case Files.json API](https://apis.io/apis/myosintapp-com/myosintapp-com-case-files-json-api/) — The Case Files.json API from MyOSINT, for case files.json.
 - [MyOSINT Index.json API](https://apis.io/apis/myosintapp-com/myosintapp-com-index-json-api/) — The Index.json API from MyOSINT, for index.json.
 - [MyOSINT Latest.json API](https://apis.io/apis/myosintapp-com/myosintapp-com-latest-json-api/) — The Latest.json API from MyOSINT, for latest.json.
 - [MyOSINT Stats.json API](https://apis.io/apis/myosintapp-com/myosintapp-com-stats-json-api/) — The Stats.json API from MyOSINT, for stats.json.
+- [MyOSINT Breaches API](https://apis.io/apis/myosintapp-com/myosintapp-com-breaches-api/) — The Breaches API from MyOSINT, for breaches.
+- [MyOSINT Breaches.json API](https://apis.io/apis/myosintapp-com/myosintapp-com-breaches-json-api/) — The Breaches.json API from MyOSINT, for breaches.json.
 
 ### Published properties
 
@@ -139,36 +139,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.3** — developing · rubric 0.27.0 · scored 2026-12-16
+**Kin Score 45.6** — developing · rubric 0.43.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 47.5 |
+| Discoverability | 73.2 |
+| Contract quality | 54.6 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 19.0 |
-| Access clarity | 60.0 |
+| Developer ergonomics | 27.2 |
+| Access clarity | 48.5 |
 
-**Agent readiness 25.8** — agent-aware
+**Agent readiness 32.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
 | Auth Clarity | — |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
@@ -176,8 +176,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/myosintapp-com/](https://apis.io/providers/myosintapp-com/).
 
